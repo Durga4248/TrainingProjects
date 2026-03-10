@@ -1,0 +1,39 @@
+<html>
+
+<head>
+    <title>n*n Identity Matrix</title>
+    <script>
+        function IdentityMatrix() {
+            alert('working...');
+            let num = document.getElementById('num').value;
+
+            var row;
+            var col;
+
+            for (row = 0; row < num; row++) {
+                for (col = 0; col < num; col++) {
+
+
+                    if (row == col)
+                        document.write(1 + " ");
+                    else
+                        document.write(0 + " ");
+
+                }
+                document.write(" \n" + "<br>");
+            }
+            return 0;
+        }
+    </script>
+</head>
+
+<body>
+    Enter n:
+    <input type="text" id="num" />
+    <input type="button" value="Identity Matrix" onclick="IdentityMatrix()" />
+    <div id="display">
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.1/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"
+        integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/ui/1.13.1/jquery-ui.min.js"
+        integrity="sha256-eTyxS0rkjpLEo16uXTS0uVCS4815lc40K2iVpWDvdSY=" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+   <form method="post">
+    <label for="movie">Search movie</label><br>
+
+    <input id="movie" name="movie">
+    <!-- <label for="hero">hero</label>
+    <input id="hero" name="hero"> -->
+    <button type="submit">Details</button>
+</form>
+    <!-- <script>
+        $(document).ready(function () {
+            $("#movie").autocomplete({
+                source: async function (req, res) {
+                    let data = await fetch(`http://localhost:8000/?term=${req.term}`)
+                        .then(results => results.json())
+                        .then(results => results.map(result => {
+                            return { label: result.Name, value: result.Name, id: result._id, hero: result.Hero }
+                        }))
+                    //console.log(data);
+                    res(data);
+                },
+
+                minLength: 2,
+                select: function (event, ui) {
+                    console.log(ui.item.hero);
+
+                    /* if (ui.item.id == '622da4d06b2b10e4b6fb83a8') {
+                        window.location.href = `http://localhost:8000/movies/${ui.item.label}/${ui.item.id}`;
+                    } else {
+                        window.location.href = './results.html';
+                    } */
+                }
+
+            })
+            /* const movie = $("#movie").val();
+            console.log(movie) */
+            $("#hero").autocomplete({
+                source: async function (req, res) {
+                    let data = await fetch(`http://localhost:8000/?term=${req.term}`)
+                        .then(results => results.json())
+                        .then(results => results.map(result => {
+                            return { label: result.Hero, value: result.Hero, id: result._id, movie: result.Name }
+                        }))
+                    // console.log(data);
+                    res(data);
+                },
+                minLength: 2,
+                select: function (event, ui) {
+                    console.log(ui.item.movie);
+
+                    const movie = $("#movie").val();
+                     
+                    
+                       
+                        
+                       
+                    
+                
+
+                
+                          /* if(ui.item.id== '622da4d06b2b10e4b6fb83a8'){
+                            window.location.href = `http://localhost:8000/movies/${ui.item.label}/${ui.item.id}`;
+                         }else{
+                           window.location.href ='./results.html';
+                         } */
+                 }
+            })
+        });
+    </script> -->
+</body>
+
+</html>

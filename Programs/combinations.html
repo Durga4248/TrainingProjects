@@ -1,0 +1,40 @@
+<html>
+
+<head>
+    <script>
+        function get() {
+            let str = document.getElementById('str').value;
+            let len = str.length;
+
+            let combinations = [];
+            let tempArray = [];
+            for (let i = 0; i < len; i++) {
+                tempArray = [str[i]];
+                let index = 0;
+                while (combinations[index]) {
+                    tempArray.push("" + combinations[index] + str[i]);
+                    index++;
+                }
+                combinations = combinations.concat(tempArray);
+            }
+
+            document.getElementById('combinations').innerHTML = combinations;
+
+
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+    <input type="text" id="str">
+    <button onclick="get()">Get All Combinations</button><br><br>
+    <div id="combinations">
+
+    </div>
+    
+</body>
+
+</html>

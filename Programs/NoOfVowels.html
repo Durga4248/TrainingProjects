@@ -1,0 +1,34 @@
+<html>
+
+<head>
+    <title>No Of vowels in string</title>
+    <script>
+        function vowels() {
+            let str = document.getElementById('str').value;
+            let count = 0;
+            let array = str.split('');
+            let vowels = ['A', 'E', 'I', 'O', 'U', 'a', 'e', 'i', 'o', 'u']
+            
+            for (let i = 0; i < array.length; i++) {
+                for (let j = 0; j < vowels.length; j++) {
+                    if (array[i] == vowels[j]) {
+                        count++;
+                    }
+                }
+            }
+            document.getElementById('display').innerHTML=`<h4>No.Of Vowels:${count}</h4>`;
+        }
+    </script>
+</head>
+
+<body>
+    <label for="str">Enter String:</label>
+    <input type="text" id="str" />
+    <button onclick="vowels()">vowels</button><br><br>
+    
+    <div id="display">
+         
+    </div>
+</body>
+
+</html>

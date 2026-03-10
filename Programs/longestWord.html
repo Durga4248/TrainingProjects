@@ -1,0 +1,42 @@
+<html>
+
+<head>
+    <title>Longest Word</title>
+    <script>
+        function longestWord() {
+            let str = document.getElementById('str').value;
+            let arr = str.split(' ');
+            let LWords;
+            for (var i = 0; i < arr.length; i++) {
+                for (var j = i + 1; j < arr.length; j++) {
+
+                    if (arr[i].length < arr[j].length) {
+                        temp = arr[i];
+                        arr[i] = arr[j];
+                        arr[j] = temp;
+                    } else if (arr[i].length == arr[j].length) {
+                        LWords = arr[i] + "," + arr[j];
+                    }
+                }
+            }
+            let array = arr[0];
+            console.log(array);
+            if (!LWords) {
+                document.getElementById('display').innerHTML = array;
+            } else {
+                document.getElementById('display').innerHTML = LWords;
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <label for="str">Enter String:</label>
+    <input type="text" id="str" />
+    <button onclick="longestWord()">Get Longest Word</button><br><br>
+
+    <h4>Longest word in the string:</h4>
+    <p id="display"></p>
+</body>
+
+</html>

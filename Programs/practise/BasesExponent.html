@@ -1,0 +1,26 @@
+<html>
+    <head>
+         <title>Exponent of Base</title>
+         <script>
+            function getValue(){
+                let base=document.getElementById('base').value;
+                let exponent=document.getElementById('exponent').value;
+                let temp=1,i=1;
+                while(i<=exponent){
+                    temp=temp*base;
+                    i++;
+                }
+                alert("Exponent value is:"+temp);
+            }
+         </script>
+    </head>
+    <body>
+       <center>
+           Enter base(b):
+           <input type="text" id="base"/><br><br>
+           Enter exponent value:
+           <input type="text" id="exponent"/><br><br>
+           <input type="button" value="value" onclick="getValue()"/>
+       </center>
+    </body>
+</html>

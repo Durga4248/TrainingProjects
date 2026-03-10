@@ -1,0 +1,66 @@
+<html>
+
+<head>
+    <title>ReverseNumber</title>
+    <script>
+
+        function reverseNumber() {
+            /* let num = document.getElementById('number').value;
+            let rev = 0;
+            console.log(num);
+            let lastDigit;
+            if (num % 10 > 0) {
+                 while (num > 10) {
+                    lastDigit = num % 10;
+                    rev = rev * 10 + lastDigit;
+                    num = parseInt(num / 10);
+                }
+               
+                rev = rev * 10 + num;
+                document.getElementById('revValue').innerHTML = rev; 
+                
+             } else{
+                while (num > 10) {
+                    lastDigit = num % 10;
+                    rev = rev * 10 + lastDigit;
+                    num = parseInt(num / 10);
+                }
+                rev = rev * 10 + num;
+                document.getElementById('revValue').innerHTML = "0"+rev; 
+            } */
+            let num = document.getElementById('number').value;
+            let regex = /[^0-9]/g;
+            let count = num.length;
+            let reversedNumber = "";
+            if (!regex.test(num)) {
+                for (let i = count - 1; i >= 0; i--) {
+                    reversedNumber = reversedNumber + num[i];
+                }
+                console.log(reversedNumber);
+            } else {
+                console.log('please enter numbers only');
+            }
+            /* let num = document.getElementById('number').value;
+             let reversedNumber = 0;
+             let remainder;
+             for (; num != 0; num = parseInt(num / 10)) {
+                 remainder = num % 10;
+                 reversedNumber = reversedNumber * 10 + remainder;
+             }
+             console.log(reversedNumber);*/
+        }
+
+    </script>
+</head>
+
+<body>
+
+    <label for="number">Enter Number: </label><br><br>
+    <input type="text" id="number" name="number" />
+    <button onclick="reverseNumber()">Reversed Number</button><br><br>
+    <div id="revValue">
+
+    </div>
+</body>
+
+</html>

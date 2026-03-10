@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="/css/tickets.css" />
+        <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+        <script>
+            $(document).ready(function(){
+                $("#bookbtn").click(function(){
+                   $("#confirmation").show(); $("#Details").hide();
+                   $("#bookbtn").hide();  $("#cancelbtn").hide();
+               })
+               $("#nobtn").click(function(){
+                   $("#detailspage").show(); $("#confirmation").hide();
+               })
+            })
+        </script> -->
+    </head>
+    <body>
+        <form id="Details" method="post" action="http://localhost:5000/Tickets.html">
+            <h1 align="center"> Details</h1>
+            <div id="detailspage" >
+                <!-- <label for="name"><b>Name</b></label>
+                <input type="text" placeholder="Enter name" name="name" required></br></br> -->
+
+                <label for="email"><b>Email</b></label>
+                <input type="email" placeholder="Enter email" name="email" autocomplete="off" required></br></br>
+
+                <label for="City"><b>City</b></label>
+                <input type="text" placeholder="City" name="city" autocomplete="off" required></br></br>
+
+                <label for="Theatre"><b>Theatre</b></label>
+                <input type="text" placeholder="Theatre" name="theatre" autocomplete="off"  required></br></br>
+
+                <label for="movie"><b>Movie</b></label>
+                <input type="text" placeholder="Enter movie name" name="movie" autocomplete="off" required></br></br>
+
+                <label for="seats"><b>No.of seats</b></label>
+                <input type="text" placeholder="Enter no.of seats" id="seats" name="seats" autocomplete="off" required></br></br>
+
+                <button id="bookbtn" type="submit">Book</button>
+                
+                
+            </div>
+             </form>
+             <div id="book/cancelbutton" hidden>
+                 <!-- <button id="bookbtn">Book</button> -->
+                 <button type="button" id="cancelbtn" onclick="history.back()" >Cancel</button>
+            </div>
+             <form>
+            <div id="confirmation" hidden >
+                <h1 align="center" style="color:cornflowerblue">Do you really want to book ticket?</h1>
+                <button id="yesbtn" onclick="document.getElementById('Details').submit()">yes</button>
+                <button id="nobtn">No</button>
+            </div>
+        </form>
+            
+            
+    </body>
+</html>

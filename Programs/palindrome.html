@@ -1,0 +1,45 @@
+<html>
+
+<head>
+    <title>palindrome</title>
+    <script>
+        function palindrome() {
+            let string = document.getElementById('str').value;
+            var regex = /[^A-Za-z0-9 ]/g;
+            
+            str = string.toLowerCase().replace(regex, '');
+           
+
+        let ReversedString = "";
+
+        for (let i = 1; i <= str.length; i++) {
+
+            ReversedString = ReversedString + str.charAt(str.length - i);
+
+        }
+        console.log(ReversedString);
+
+        if (str==(ReversedString)) {
+           document.getElementById('displayResult').innerHTML=string+ ": palindrome";
+        } else {
+            document.getElementById('displayResult').innerHTML=string+ ": Not palindrome";
+        }
+    }
+
+    </script>
+</head>
+
+<body>
+
+    <label for="str">Enter string:</label>
+    <input type="text" name="str" id="str" />
+
+    <button onclick="palindrome()">check</button><br><br>
+    <div id="displayResult">
+
+    </div>
+
+
+</body>
+
+</html>

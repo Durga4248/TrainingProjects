@@ -1,0 +1,56 @@
+<html>
+
+<head>
+    <title>Alphabetical Order</title>
+    <script>
+        function alphabeticalOrder() {
+            let str = document.getElementById('str').value;
+            /* let len = str.length;
+               let temp;
+            for (let i = 0; i < len; i++) {
+                 
+                for (let j = i + 1; j < len; j++) {
+                    if (str[i] > str[j]) {
+                        temp=str[i];
+                        str[i]=str[j];
+                        str[j]=temp
+
+                    }
+                    
+                }
+            }
+            document.getElementById('display').innerHTML=str;
+            
+            console.log(str); */
+            var arr = str.split('');
+            var tmp;
+            for (var i = 0; i < arr.length; i++) {
+                for (var j = i + 1; j < arr.length; j++) {
+
+                    if (arr[i] > arr[j]) {
+                        temp = arr[i];
+                        arr[i] = arr[j];
+                        arr[j] = temp;
+                    }
+                }
+            }
+            let array = arr.join('');
+            console.log(array);
+            document.getElementById('display').innerHTML = array;
+        }
+    </script>
+</head>
+
+<body>
+    <label for="str">
+        Enter String:
+    </label>
+    <input type="text" id="str" />
+    <button onclick="alphabeticalOrder()">Arrange</button>
+    <div id="display">
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<html>
+
+<head>
+    <title>details</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.1/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"
+        integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/ui/1.13.1/jquery-ui.js"></script>
+
+</head>
+
+<body>
+    <form method="post" action="">
+        username:
+        <input type="text" id="username" name="username" />
+        password:
+        <input type="password" id="psw" name="psw" />
+        <input type="submit" id="submit" value="submit" />
+    </form>
+    <script>
+        $(document).ready(function () {
+
+
+            $('form').on('submit', function (e) {
+                let user_name = $("#username").val();
+                let password = $("#psw").val();
+                let user = {
+                    username: user_name,
+                    password: password
+                }
+
+                e.preventDefault();
+
+                $.ajax({
+                    type: 'GET',
+                    url: "http://localhost:3000/save/user_details",
+                    data: { userData: user },
+                    success: function (data) {
+                        data.forEach(element => {
+                            console.log(element);
+                        });
+                        //console.log(data[]);
+
+                        $('form').unbind('submit').submit();
+                    },
+                    error: function (err) {
+                        alert(err);
+                    }
+                })
+            })
+        })
+
+    </script>
+</body>
+
+</html>

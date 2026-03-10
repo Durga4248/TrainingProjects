@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="/css/login.css" />
+        <link rel="icon" type="image/x-icon" href="/images/bookmyshow_logo.jpg">
+        <title>BookMyShow-Login Page</title>
+    </head>
+    <body>
+        
+        <form id="loginpage" method="post" action="http://localhost:5000/login.html">
+            <h1 align="center"> Login page</h1>
+            <div class="container">
+                <label for="uname"><b>Email</b></label>
+                <input type="email" placeholder="Enter email" name="email" autocomplete="off" required>
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Enter Password" name="psw" required>
+                <button type="submit">Login</button>
+                
+                <label>
+                <input type="checkbox" checked="checked" name="remember"> Remember me
+                </label>
+            </div>
+            <div class="container" style="background-color:#f1f1f1">
+                <button type="button" class="cancelbtn" onclick="history.back()" >Cancel</button>
+                <span class="psw">Forgot <a href="#">password?</a></span>
+              </div>
+        </form>
+        
+    </body>
+</html>

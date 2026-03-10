@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title>No of occurences of letters in string</title>
+        <script>
+            function occurences(){
+                let str=document.getElementById('str').value;
+                let i,j,count=1;
+                let arr=str.split('');
+                for(i=0;i<arr.length;i++){
+                    for(j=i+1;j<arr.length;j++){
+                        if(arr[i]==arr[j]){
+                            count++
+                        }
+                    }
+                   console.log(`${arr[i]} appears ${count} times in string`);
+                }
+            }
+        </script>
+    </head>
+    <body>
+        Enter String:
+        <input type="text" id="str"/>
+        <input type="button" value="occurences" onclick="occurences()"/><br><br>
+        <div id="display">
+
+        </div>
+    </body>
+</html>

@@ -1,0 +1,6 @@
+trainings completed
+1.HTML and CSS
+2.Database
+3.core java
+4.java script
+5.Node JS

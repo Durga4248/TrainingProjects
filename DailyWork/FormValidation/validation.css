@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(173 238 237);
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+
+  form{
+    margin-top: 0px;
+    width:50%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color:#dddddd;
+    
+}
+form {border: 5px solid #dddddd;}
+  
+
+ 
+  /* Full-width input fields */
+  input[type=text] ,select{
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0px 10px 0px;
+    display: inline-block;
+    border: 1px solid #1d1c1c;
+    background: #f3e5f5;
+  }
+  
+  input[type=text]:focus, input[type=password]:focus {
+    background-color: #ddd;
+    outline: none;
+  }
+  label{
+      font-size: medium;
+      color:black;
+      font-size: larger;
+  }
+  h1{
+     text-align: center;
+  }
+  input[type=submit]{
+     width: 20%;
+     height: 40px;
+     margin-left: 250px;
+     margin-bottom: 20px;
+     background-color: #0080008f;
+     border-radius: 4px;
+     line-height: 15px;
+  }

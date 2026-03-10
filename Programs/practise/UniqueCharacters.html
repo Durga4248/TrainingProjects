@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>Unique Characters In String</title>
+         <script>
+             function getString(){
+                 
+                 let str=document.getElementById('str').value;
+                 let arr=str.split('');let len=arr.length;
+                 let array=[]
+                 for(let i=0;i<arr.length;i++){
+                if(!array.includes(arr[i])){
+                    array.push(arr[i]);
+                }
+              }
+              let unique=array.join('');
+                 console.log(unique);
+                 document.getElementById('display').innerHTML=`<h4>Unique characters in string are = </h2>${unique}`;
+             }
+         </script>
+    </head>
+    <body>
+        Enter String:
+        <input type="text" id="str"/>
+        <input type="button" value="get" onclick="getString()"/><br><br>
+        <div id="display">
+
+        </div>
+    </body>
+</html>

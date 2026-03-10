@@ -1,0 +1,43 @@
+<html>
+
+<head>
+    <title>First letter of word capital</title>
+    <script>
+        function convert() {
+            var str = document.getElementById("str").value;
+            var arr = str.split(' ');
+            var capital = [], first, array = [], word;
+
+            /*  console.log(arr);
+             var capital=arr[0].split('');
+             var fl=capital[0].toUpperCase();
+             capital[0]=fl;
+             console.log(capital[0]);
+             var array=capital.join('');
+             console.log(array); */
+           for (let i = 0; i < arr.length; i++) {
+                capital = arr[i].split('');
+                capital[0] = capital[0].toUpperCase();
+                console.log(capital[2]);
+                word = capital.join('');
+
+                array.push(word);
+            }
+            let capitalWord=array.join(' ');
+            console.log(capitalWord); 
+            document.getElementById('display').innerHTML=`<h3>${capitalWord}</h3>`
+        }
+
+    </script>
+</head>
+
+<body>
+    <label for="str">Enter String:</label>
+    <input type="text" id="str" />
+    <button onclick="convert()">convert</button>
+    <div id="display">
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        Prime Number
+    </title>
+
+    <script>
+
+
+        function prime() {
+
+            let num = document.getElementById('number').value;
+
+
+            var i, flag = 0;
+
+            for (i = 2; i <= num - 1; i++)
+                if (num % i == 0) {
+                    flag = 1;
+                    break;
+                }
+
+            
+            if (flag == 0)
+                alert(num + " is prime");
+            else
+                alert(num + " is not prime");
+        }
+    </script>
+</head>
+
+<body>
+    
+        Enter the number:
+        <input type="text" id="number" value="">
+
+        <br><br>
+
+        <input type="button" value="Check" onClick="prime()">
+   
+</body>
+
+</html>
